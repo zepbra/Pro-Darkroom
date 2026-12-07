@@ -1,0 +1,16 @@
+# Rust & Wasm build artifacts
+target/
+**/target/
+photo-engine/pkg/
+**/*.rs.bk
+
+# Node & Frontend build artifacts
+node_modules/
+**/node_modules/
+web-ui/dist/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
